@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "dgSpecHash": "eSFzwW1zts8sYQRVDMQGH25cm5xYinZr6WO0RFLp30GbIVxNhLVa1vR2uWuNc8b7B0sEv6+nNY9KTzGyNySzbQ==",
+  "success": true,
+  "projectFilePath": "C:\\AI\\FaceDetectionApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Гранит наук\\.nuget\\packages\\emgu.cv\\4.13.0.5924\\emgu.cv.4.13.0.5924.nupkg.sha512",
+    "C:\\Users\\Гранит наук\\.nuget\\packages\\emgu.cv.runtime.windows\\4.13.0.5924\\emgu.cv.runtime.windows.4.13.0.5924.nupkg.sha512",
+    "C:\\Users\\Гранит наук\\.nuget\\packages\\emgu.runtime.windows.msvc.rt.arm64\\19.44.35224\\emgu.runtime.windows.msvc.rt.arm64.19.44.35224.nupkg.sha512",
+    "C:\\Users\\Гранит наук\\.nuget\\packages\\emgu.runtime.windows.msvc.rt.x64\\19.44.35224\\emgu.runtime.windows.msvc.rt.x64.19.44.35224.nupkg.sha512",
+    "C:\\Users\\Гранит наук\\.nuget\\packages\\emgu.runtime.windows.msvc.rt.x86\\19.44.35224\\emgu.runtime.windows.msvc.rt.x86.19.44.35224.nupkg.sha512",
+    "C:\\Users\\Гранит наук\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\9.0.0\\microsoft.bcl.asyncinterfaces.9.0.0.nupkg.sha512",
+    "C:\\Users\\Гранит наук\\.nuget\\packages\\system.buffers\\4.5.1\\system.buffers.4.5.1.nupkg.sha512",
+    "C:\\Users\\Гранит наук\\.nuget\\packages\\system.drawing.common\\8.0.0\\system.drawing.common.8.0.0.nupkg.sha512",
+    "C:\\Users\\Гранит наук\\.nuget\\packages\\system.drawing.primitives\\4.3.0\\system.drawing.primitives.4.3.0.nupkg.sha512",
+    "C:\\Users\\Гранит наук\\.nuget\\packages\\system.io.pipelines\\9.0.0\\system.io.pipelines.9.0.0.nupkg.sha512",
+    "C:\\Users\\Гранит наук\\.nuget\\packages\\system.memory\\4.5.5\\system.memory.4.5.5.nupkg.sha512",
+    "C:\\Users\\Гранит наук\\.nuget\\packages\\system.numerics.vectors\\4.5.0\\system.numerics.vectors.4.5.0.nupkg.sha512",
+    "C:\\Users\\Гранит наук\\.nuget\\packages\\system.runtime\\4.3.1\\system.runtime.4.3.1.nupkg.sha512",
+    "C:\\Users\\Гранит наук\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\6.0.0\\system.runtime.compilerservices.unsafe.6.0.0.nupkg.sha512",
+    "C:\\Users\\Гранит наук\\.nuget\\packages\\system.runtime.interopservices.runtimeinformation\\4.3.0\\system.runtime.interopservices.runtimeinformation.4.3.0.nupkg.sha512",
+    "C:\\Users\\Гранит наук\\.nuget\\packages\\system.text.encodings.web\\9.0.0\\system.text.encodings.web.9.0.0.nupkg.sha512",
+    "C:\\Users\\Гранит наук\\.nuget\\packages\\system.text.json\\9.0.0\\system.text.json.9.0.0.nupkg.sha512",
+    "C:\\Users\\Гранит наук\\.nuget\\packages\\system.threading.tasks.extensions\\4.5.4\\system.threading.tasks.extensions.4.5.4.nupkg.sha512",
+    "C:\\Users\\Гранит наук\\.nuget\\packages\\system.valuetuple\\4.5.0\\system.valuetuple.4.5.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1603",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Emgu.CV.runtime.windows 4.13.0.5924 зависит от Emgu.CV (>= 4.13.0), но Emgu.CV 4.13.0 не найден. Использовано наилучшее приближенное соответствие Emgu.CV 4.13.0.5924.",
+      "libraryId": "Emgu.CV",
+      "targetGraphs": [
+        ".NETFramework,Version=v4.8",
+        ".NETFramework,Version=v4.8/win7-x64"
+      ]
+    }
+  ]
+}
